@@ -4,7 +4,7 @@ POE Overlay 2 officially does not support Linux. I was able to make poeoverlay w
 
 If you are running different distro, please copy **[technical deep dive](https://github.com/Bakedpotato-99/poeoverlay2-linux-proton-install/blob/main/technical-deep-dive-poeoverlay.md)** to LLM of your choice to tailor setup to your system.
 
-Overlay fully works. Hotkeys, market, price check, login (with extra steps explained below).
+Overlay fully works. Hotkeys, market, price check, login (with extra steps explained in Step 8).
 I saw no FPS drops or mouse problems.
 
 The Overwolf client is **not** needed and is not installed. No Windows machine is needed either.
