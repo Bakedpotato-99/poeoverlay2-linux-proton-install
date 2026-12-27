@@ -24,6 +24,7 @@ Copy only the commands from the code blocks.
 LLM Disclaimer. All the steps were done by me personally. Claude Opus 5.6 was used to troubleshoot, structure the guide and write the technical deep dive.
 
 _Repo contents: README.md (this guide), technical-deep-dive-poeoverlay.md (LLM reference doc). All commands are meant to be copy-pasted manually._
+
 ---
 
 ## Step 1. Prepare
