@@ -166,7 +166,7 @@ chmod +x "$(xdg-user-dir DESKTOP)/poe2-overlay.desktop"  # allow it to start by 
 
 1. Start **Path of Exile 2** and load a character into town or your hideout.
 2. Double-click the **PoE Overlay II** icon and wait until the white window loads.
-3. Hover over an item and press the **Evaluate** hotkey (see the overlay's settings), or hold **Shift + Alt** and click the item.
+3. Hover over an item and press the **Evaluate** hotkey (**Alt + E**) (see the overlay's settings), or hold **Shift + Alt** and click the item.
 
 ---
 
