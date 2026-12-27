@@ -85,7 +85,7 @@ du -sh ~/poe2-pfx-backup  # show the size of the backup
 
 ## Step 4. Download and unpack the overlay
 
-The installer from the website is only a small downloader. These commands skip it, take the full app from the same update server and unpack it. The app is **not** installed into the prefix.
+The installer from the website is only a small downloader. These commands skip it, take the full app from the same update server and unpack it. The app is **not** installed into POE2 folder.
 
 Run the blocks one by one **in the same terminal**:
 
