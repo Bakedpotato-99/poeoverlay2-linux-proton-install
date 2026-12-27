@@ -135,7 +135,7 @@ chmod +x ~/Games/PoEOverlay2/launch_poe2_overlay.sh  # make the launcher executa
 
 ---
 
-## Step 6. Create a desktop icon
+## Step 6 (Optional). Create a desktop icon
 
 Take the real icon out of the app:
 
