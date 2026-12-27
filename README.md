@@ -1,6 +1,6 @@
 # PoE Overlay II on Linux (Path of Exile 2, Steam Proton)
 
-POE Overlay 2 officially does not support Linux. I was able to make poeoverlay work on Linux Mint 22.3 – Cinnamon 64-bit (X11) with Path of Exile 2 running via Steam Proton. If you are running different distro, please copy **[technical deep dive](technical-deep-dive-PoE-Overlay-II-Linux.md)** to LLM of your choice to tailor setup to your system.
+POE Overlay 2 officially does not support Linux. I was able to make poeoverlay work on Linux Mint 22.3 – Cinnamon 64-bit (X11) with Path of Exile 2 running via Steam Proton. If you are running different distro, please copy **[technical deep dive](https://github.com/Bakedpotato-99/poeoverlay2-linux-proton-install/blob/main/technical-deep-dive-poeoverlay.md)** to LLM of your choice to tailor setup to your system.
 
 Overlay fully works. Hotkeys, market, price check, login (with extra steps explained below).
 I saw no FPS drops or mouse problems.
@@ -21,8 +21,7 @@ Copy only the commands from the code blocks.
 
 LLM Disclaimer. All the steps were done by me personally. Claude Opus 5.6 was used to troubleshoot, structure the guide and write the technical deep dive.
 
-_Repo contents: README.md (this guide), technical-deep-dive-PoE-Overlay-II-Linux.md (LLM reference doc). All commands are meant to be copy-pasted manually._
-
+_Repo contents: README.md (this guide), technical-deep-dive-poeoverlay.md (LLM reference doc). All commands are meant to be copy-pasted manually._
 ---
 
 ## Step 1. Prepare
