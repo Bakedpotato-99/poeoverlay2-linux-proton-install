@@ -43,7 +43,7 @@ sudo apt install p7zip-full icoutils curl openssl  # unpacking tool, icon tools,
 
 ## Step 2. Find the game's Wine prefix
 
-Start **Path of Exile 2** via Steam. Then run the commands below. They find where the game's prefix and Proton live.
+Start **Path of Exile 2** via Steam. Then run the commands below in one terminal. They find where the game's prefix and Proton live.
 
 ```bash
 PID=$(for p in $(pgrep -f 'PathOfExile.*[.]exe'); do readlink -f /proc/$p/exe | grep -q '/files/' && echo $p; done | tail -1)  # find the process ID of the running game
@@ -53,19 +53,15 @@ echo "$POEPFX"  # print the prefix path so you can check it
 echo "$PROTON_DIR"  # print the Proton path so you can check it
 ```
 
-The first path should end with `compatdata/2694490/pfx`. If both paths are there, save them. If a line is empty, don't continue.
+The first path should end with `compatdata/2694490/pfx`. If a line is empty, don't continue: make sure the game is running and try again.
+
+If both paths are there, save them. The second command also saves the game's thread-sync setting, so the overlay runs in the same mode as the game.
 
 ```bash
 printf 'export POEPFX=%q\nexport PROTON_DIR=%q\n' "$POEPFX" "$PROTON_DIR" > ~/.poe2-env  # save both paths for later use
+tr '\0' '\n' < /proc/$PID/environ | grep -E '^WINE[A-Z]*SYNC=' | sed 's/^/export /' >> ~/.poe2-env  # save the game's thread-sync setting
+cat ~/.poe2-env  # show what was saved
 ```
-
-Check how the game synchronises its threads:
-
-```bash
-tr '\0' '\n' < /proc/$PID/environ | grep -E '^(WINE|PROTON).*SYNC'  # show the game's sync setting
-```
-
-This guide expects `WINEFSYNC=1`. If you see something else, check the technical deep dive before Step 5.
 
 After that, **close the game**.
 
