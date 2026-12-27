@@ -217,7 +217,6 @@ I have not tested the app's own updater yet. It may put a second copy inside the
 ## Problems
 
 - **White window:** wait at least 10–15 seconds. If it stays white, start it from the icon again. If that doesn't help, restart the game too.
-- **Overlay closes together with the terminal:** start it from the icon or with the launcher from Step 5.
 - **`No such file or directory` with an incomplete path like `/files/bin/wine`:** the saved paths are not loaded in this terminal. Run `source ~/.poe2-env`.
 - **Overlay stopped working after you changed the Proton version of the game:** repeat Step 2.
 - **Anything else:** check the log:
