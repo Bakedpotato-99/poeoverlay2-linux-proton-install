@@ -4,6 +4,8 @@ POE Overlay 2 officially does not support Linux. This guide shows how I made it 
 
 **This is a proof of concept.** The overlay starts, attaches to the game, and hotkeys, market and price check work. But it has performance problems that I have not solved. Please read the next section before you install it.
 
+**Working Setup.** This guide also contains script that I run. That works around the issues. If you are looking for easy working setup, use the script. 
+
 The Overwolf client is **not** needed and is not installed. No Windows machine is needed either.
 
 ---
