@@ -13,7 +13,7 @@ The Overwolf client is **not** needed and is not installed. No Windows machine i
 ## Known problems
 
 - **Very high memory use, possibly a memory leak.** On my PC the overlay takes 5–7 GB of RAM within the first 30 seconds, and I have seen more than that. I don't know the cause.
-- **It can freeze the whole PC.** With 32 GB of RAM, the game, the overlay, a browser and a replay recorder filled all the memory. The PC froze for about 2 minutes and Linux closed the game.
+- **It can freeze the whole PC.** With 32 GB of RAM, the game, the overlay and a browser filled all the memory. The PC froze for about 2 minutes and Linux closed the game.
 - **FPS drops.** I had drops from about 120 to 40 FPS, for example after killing a map boss. Going back to the hideout fixed it. I don't know if the overlay or the game causes this.
 - **The overlay can freeze or crash.**
 - **Closing the overlay does not remove it from the game.** Part of it stays loaded inside Path of Exile 2 until you restart the game.
