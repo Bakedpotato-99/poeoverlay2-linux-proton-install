@@ -1,6 +1,6 @@
 # My setup: launcher for PoE Overlay II on Linux
 
-This is the launcher script I use myself. It is for people who read the **[main guide](README.md)**, know about the problems, and still want to use the overlay every day.
+This is the launcher script I use myself. It is for people who read the **[main guide](https://github.com/Bakedpotato-99/poeoverlay2-linux-proton-install/blob/main/README.md)**, know about the problems, and still want to use the overlay every day.
 
 **It does not fix the memory use or the FPS drops.** It watches the overlay and restarts it before it takes all your memory. Use it at your own risk. It is tested on one Linux Mint PC with 32 GB of RAM.
 
@@ -13,13 +13,13 @@ This is the launcher script I use myself. It is for people who read the **[main 
 - asks Linux to close the overlay before the game if the PC runs out of memory
 - keeps a history of crashes and memory use
 
-The script: **[launch_poe2_overlay.sh](launch_poe2_overlay.sh)**. Please read it before you run it. Every important line has a comment.
+The script: **[launch_poe2_overlay.sh](https://github.com/Bakedpotato-99/poeoverlay2-linux-proton-install/blob/main/launch_poe2_overlay.sh)**. Please read it before you run it. Every important line has a comment.
 
 ---
 
 ## Step 1. Do the basic install
 
-Follow **Steps 1–5 of the [main guide](README.md)** first and make sure the overlay works. Then close the overlay.
+Follow **Steps 1–5 of the [main guide](https://github.com/Bakedpotato-99/poeoverlay2-linux-proton-install/blob/main/README.md)** first and make sure the overlay works. Then close the overlay.
 
 Install the extra tools (many distros already have them):
 
@@ -105,7 +105,7 @@ If the overlay is already open, clicking the icon closes the old copy and starts
 
 ## Connect your Path of Exile account (optional)
 
-Price checks work without this. The login button in the app doesn't open the browser on Linux. The small **[login-helper.sh](login-helper.sh)** catches the login link, so you can open it yourself. Only the overlay uses it.
+Price checks work without this. The login button in the app doesn't open the browser on Linux. The small **[login-helper.sh](https://github.com/Bakedpotato-99/poeoverlay2-linux-proton-install/blob/main/login-helper.sh)** catches the login link, so you can open it yourself. Only the overlay uses it.
 
 Download the helper and restart the overlay with it:
 
@@ -146,4 +146,4 @@ rm -rf ~/poe2-overlay-crashes ~/Games/PoEOverlay2-old ~/.poe2-overlay.lock ~/.po
 [ -e ~/Games/PoEOverlay2/launch_poe2_overlay.sh ] && echo "FAILED: the launcher is still there" || echo "OK: launcher removed"  # check the result
 ```
 
-The overlay itself stays installed. To remove it too, follow the uninstall section of the [main guide](README.md).
+The overlay itself stays installed. To remove it too, follow the uninstall section of the [main guide](https://github.com/Bakedpotato-99/poeoverlay2-linux-proton-install/blob/main/README.md).
