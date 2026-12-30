@@ -39,7 +39,7 @@ I don't recommend it with 16 GB of RAM. Save your work in other programs before 
 - The developer of PoE Overlay II supports Windows only, so don't send them Linux bug reports.
 - Copy only the commands from the code blocks. Don't paste terminal output back into the terminal.
 
-_LLM Disclaimer. All testing was done by me personally on my own PC. Claude Opus 5.6 was used to troubleshoot, write the launcher script, structure the guides and write the technical deep dive.
+_LLM Disclaimer. All testing was done by me personally on my own PC. Claude Opus 5.6 was used to troubleshoot, write the launcher script, structure the guides and write the technical deep dive._
 
 ---
 
