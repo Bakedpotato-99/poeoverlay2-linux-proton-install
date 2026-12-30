@@ -4,7 +4,7 @@ POE Overlay 2 officially does not support Linux. This guide shows how I made it 
 
 **This is a proof of concept.** The overlay starts, attaches to the game, and hotkeys, market and price check work. But it has performance problems that I have not solved. Please read the next section before you install it.
 
-**Working Setup.** This guide also contains script that I run. That works around the issues. If you are looking for easy working setup, use the script. 
+**Working Setup.** This guide also contains script that I run. That works around the issues. If you are looking for easy working setup, use the **[script](https://github.com/Bakedpotato-99/poeoverlay2-linux-proton-install/blob/main/launcher-guide.md)**.
 
 The Overwolf client is **not** needed and is not installed. No Windows machine is needed either.
 
@@ -27,8 +27,8 @@ I don't recommend it with 16 GB of RAM. Save your work in other programs before 
 | | What it is |
 |---|---|
 | **This page** | Basic install. You start the overlay by hand with a few commands. |
-| **[Launcher guide](launcher-guide.md)** | My own setup: a script that starts the overlay from an icon, updates it, restarts it after a crash and limits its memory. **It does not fix the problems above, it only makes them easier to live with.** Use it at your own risk. |
-| **[Technical deep dive](technical-deep-dive-poeoverlay.md)** | Everything I found out, written for LLMs. If you use a different distro or something doesn't work, copy it to the LLM of your choice. |
+| **[Launcher guide](https://github.com/Bakedpotato-99/poeoverlay2-linux-proton-install/blob/main/launcher-guide.md)** | My own setup: a script that starts the overlay from an icon, updates it, restarts it after a crash and limits its memory. **It does not fix the problems above, it only makes them easier to live with.** Use it at your own risk. |
+| **[Technical deep dive](https://github.com/Bakedpotato-99/poeoverlay2-linux-proton-install/blob/main/technical-deep-dive-poeoverlay.md)** | Everything I found out, written for LLMs. If you use a different distro or something doesn't work, copy it to the LLM of your choice. |
 
 ---
 
@@ -148,7 +148,7 @@ You can close the terminal after that.
 
 To check a price, hover over an item and press **Alt + E**, or hold **Shift + Alt** and click the item to open the market overlay.
 
-If you want an icon instead of commands, see the **[launcher guide](launcher-guide.md)**. Connecting your Path of Exile account is described there too. Price checks work without it.
+If you want an icon instead of commands, see the **[launcher guide](https://github.com/Bakedpotato-99/poeoverlay2-linux-proton-install/blob/main/launcher-guide.md)**. Connecting your Path of Exile account is described there too. Price checks work without it.
 
 ---
 
@@ -188,7 +188,7 @@ The app's own updater does not work in this setup. It shows "Update failed". Clo
 - **`No such file or directory` with an incomplete path like `/files/bin/wine`:** run `source ~/.poe2-env` in this terminal first.
 - **FPS drops:** go back to your hideout or to character selection. If it doesn't help, restart the game.
 - **It stopped working after you changed the Proton version of the game:** repeat Step 2.
-- **Anything else:** look at the log and copy it to an LLM together with the **[technical deep dive](technical-deep-dive-poeoverlay.md)**:
+- **Anything else:** look at the log and copy it to an LLM together with the **[technical deep dive](https://github.com/Bakedpotato-99/poeoverlay2-linux-proton-install/blob/main/technical-deep-dive-poeoverlay.md)**:
 
 ```bash
 grep -avE 'fixme|address_sorter|marshal_object|Fontconfig|err:ole' ~/poe2-overlay.log | tail -60 || echo "No log found"  # last log lines without the usual noise
@@ -218,13 +218,13 @@ rm -rf ~/Games/PoEOverlay2 ~/.poe2-env ~/poe2-overlay.log ~/Downloads/poe2-overl
 [ -e ~/Games/PoEOverlay2 ] && echo "FAILED: the app folder is still there" || echo "OK: the overlay is removed"  # check the result
 ```
 
-If you used the launcher, also follow the last section of the [launcher guide](launcher-guide.md).
+If you used the launcher, also follow the last section of the [launcher guide](https://github.com/Bakedpotato-99/poeoverlay2-linux-proton-install/blob/main/launcher-guide.md).
 
 ---
 
 ## References
 
-_Repo contents: README.md (this guide), launcher-guide.md (my own setup), launch_poe2_overlay.sh (the launcher script), login-helper.sh (used once for the account login), technical-deep-dive-poeoverlay.md (LLM reference doc)._
+_Repo contents: README.md (this guide), [launcher-guide.md](https://github.com/Bakedpotato-99/poeoverlay2-linux-proton-install/blob/main/launcher-guide.md) (my own setup), [launch_poe2_overlay.sh](https://github.com/Bakedpotato-99/poeoverlay2-linux-proton-install/blob/main/launch_poe2_overlay.sh) (the launcher script), [login-helper.sh](https://github.com/Bakedpotato-99/poeoverlay2-linux-proton-install/blob/main/login-helper.sh) (used once for the account login), [technical-deep-dive-poeoverlay.md](https://github.com/Bakedpotato-99/poeoverlay2-linux-proton-install/blob/main/technical-deep-dive-poeoverlay.md) (LLM reference doc)._
 
 PoE Overlay II: https://www.poeoverlay.com/poe2
 
